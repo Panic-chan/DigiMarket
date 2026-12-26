@@ -1,0 +1,25 @@
+market/orders.py  or not MIN_RATING <= rating <= MAX_RATING -> 
+.....................................................................F......F........................................
+======================================================================
+FAIL: test_bad_grade (test_seller.Seller.test_bad_grade)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/tmp3vj642zc/tests/test_seller.py", line 19, in test_bad_grade
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_zero_grade (test_seller.Seller.test_zero_grade)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/tmp3vj642zc/tests/test_seller.py", line 46, in test_zero_grade
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 117 tests in 0.010s
+
+FAILED (failures=2)
+Ожидаемый дефект обнаружен. Временная копия удалена.

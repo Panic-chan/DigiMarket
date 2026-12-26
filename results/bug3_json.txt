@@ -1,0 +1,29 @@
+data_io.py data=db) -> records=db)
+...............................F.E...................................................................................
+======================================================================
+ERROR: test_roundtrip (test_files.Json.test_roundtrip)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/tmptsjose74/tests/test_files.py", line 40, in test_roundtrip
+    self.assertEqual(io.import_json(self.file), self.db)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/tmptsjose74/data_io.py", line 18, in import_json
+    return validate_json(json.loads(Path(path).read_text(encoding='utf-8-sig'))).checked()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/tmptsjose74/data_validator.py", line 19, in checked
+    raise ValueError('\n'.join(self.errors))
+ValueError: Ошибка JSON: 'data'
+
+======================================================================
+FAIL: test_data_key (test_files.Json.test_data_key)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/tmptsjose74/tests/test_files.py", line 36, in test_data_key
+    self.assertIn("data", self.snapshot().keys())
+AssertionError: 'data' not found in dict_keys(['source', 'version', 'created', 'records'])
+
+----------------------------------------------------------------------
+Ran 117 tests in 0.010s
+
+FAILED (failures=1, errors=1)
+Ожидаемый дефект обнаружен. Временная копия удалена.

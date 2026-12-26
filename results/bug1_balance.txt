@@ -1,0 +1,57 @@
+market/orders.py ["balance"] += order["price"] -> ["balance"] -= order["price"]
+..............FF...............................................F..F..................................................
+======================================================================
+FAIL: test_reject (test_dispute.Dispute.test_reject)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/tmp5vuzny5t/tests/test_dispute.py", line 39, in test_reject
+    self.assertEqual((o["status"], self.seller["balance"]), ("completed", 490))
+AssertionError: Tuples differ: ('completed', -490) != ('completed', 490)
+
+First differing element 1:
+-490
+490
+
+- ('completed', -490)
+?               -
+
++ ('completed', 490)
+
+======================================================================
+FAIL: test_repeat_decision (test_dispute.Dispute.test_repeat_decision)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/tmp5vuzny5t/tests/test_dispute.py", line 46, in test_repeat_decision
+    self.assertEqual(self.seller["balance"], 490)
+AssertionError: -490 != 490
+
+======================================================================
+FAIL: test_no_double_payment (test_purchase.Purchase.test_no_double_payment)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/tmp5vuzny5t/tests/test_purchase.py", line 43, in test_no_double_payment
+    self.assertEqual(self.seller["balance"], 490)
+AssertionError: -490 != 490
+
+======================================================================
+FAIL: test_price_snapshot (test_purchase.Purchase.test_price_snapshot)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/tmp5vuzny5t/tests/test_purchase.py", line 25, in test_price_snapshot
+    self.assertEqual((order["price"], self.seller["balance"]), (490, 490))
+AssertionError: Tuples differ: (490, -490) != (490, 490)
+
+First differing element 1:
+-490
+490
+
+- (490, -490)
+?       -
+
++ (490, 490)
+
+----------------------------------------------------------------------
+Ran 117 tests in 0.014s
+
+FAILED (failures=4)
+Ожидаемый дефект обнаружен. Временная копия удалена.

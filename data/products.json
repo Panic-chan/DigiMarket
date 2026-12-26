@@ -1,0 +1,866 @@
+[
+  {
+    "seller_id": 2,
+    "category_id": 1,
+    "title": "Minecraft Java & Bedrock",
+    "description": "Цифровой товар. Код выдаётся сразу после оплаты.",
+    "price": 1890.0,
+    "status": "active",
+    "reject_reason": "",
+    "keys": [
+      {
+        "value": "DEMO-410C1156",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-EBC51CBC",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-21EAD70A",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-AB61B1B9",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-21BC29CB",
+        "is_sold": false
+      }
+    ],
+    "id": 1
+  },
+  {
+    "seller_id": 2,
+    "category_id": 1,
+    "title": "GTA V Premium",
+    "description": "Цифровой товар. Код выдаётся сразу после оплаты.",
+    "price": 1190.0,
+    "status": "active",
+    "reject_reason": "",
+    "keys": [
+      {
+        "value": "DEMO-034B6268",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-00835939",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-A08513E9",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-E44BACD2",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-938162A0",
+        "is_sold": false
+      }
+    ],
+    "id": 2
+  },
+  {
+    "seller_id": 2,
+    "category_id": 1,
+    "title": "Cyberpunk 2077",
+    "description": "Цифровой товар. Код выдаётся сразу после оплаты.",
+    "price": 1990.0,
+    "status": "active",
+    "reject_reason": "",
+    "keys": [
+      {
+        "value": "DEMO-2121335D",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-15E90BD0",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-1DF14CB4",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-9EE8A001",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-7F0090D2",
+        "is_sold": false
+      }
+    ],
+    "id": 3
+  },
+  {
+    "seller_id": 2,
+    "category_id": 1,
+    "title": "Elden Ring",
+    "description": "Цифровой товар. Код выдаётся сразу после оплаты.",
+    "price": 2790.0,
+    "status": "active",
+    "reject_reason": "",
+    "keys": [
+      {
+        "value": "DEMO-8571F547",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-36360E3D",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-B40A0E2B",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-5B946767",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-6541A91F",
+        "is_sold": false
+      }
+    ],
+    "id": 4
+  },
+  {
+    "seller_id": 2,
+    "category_id": 1,
+    "title": "Baldur's Gate 3",
+    "description": "Цифровой товар. Код выдаётся сразу после оплаты.",
+    "price": 2590.0,
+    "status": "active",
+    "reject_reason": "",
+    "keys": [
+      {
+        "value": "DEMO-514FF8E5",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-1F35018F",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-5176D7AB",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-2500572B",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-9F04B3E4",
+        "is_sold": false
+      }
+    ],
+    "id": 5
+  },
+  {
+    "seller_id": 2,
+    "category_id": 1,
+    "title": "Red Dead Redemption 2",
+    "description": "Цифровой товар. Код выдаётся сразу после оплаты.",
+    "price": 1690.0,
+    "status": "active",
+    "reject_reason": "",
+    "keys": [
+      {
+        "value": "DEMO-0E350A09",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-15C5B54D",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-65D708D0",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-5460B79C",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-5C4D8CA3",
+        "is_sold": false
+      }
+    ],
+    "id": 6
+  },
+  {
+    "seller_id": 2,
+    "category_id": 1,
+    "title": "The Witcher 3 Complete",
+    "description": "Цифровой товар. Код выдаётся сразу после оплаты.",
+    "price": 790.0,
+    "status": "active",
+    "reject_reason": "",
+    "keys": [
+      {
+        "value": "DEMO-1FBDE8C6",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-B91E9AD8",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-ED098BE5",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-FDC55D9A",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-50D83B91",
+        "is_sold": false
+      }
+    ],
+    "id": 7
+  },
+  {
+    "seller_id": 2,
+    "category_id": 1,
+    "title": "Hogwarts Legacy",
+    "description": "Цифровой товар. Код выдаётся сразу после оплаты.",
+    "price": 2190.0,
+    "status": "active",
+    "reject_reason": "",
+    "keys": [
+      {
+        "value": "DEMO-E91BF0B6",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-7F977433",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-8D6D7D76",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-410067DB",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-8F3EAB50",
+        "is_sold": false
+      }
+    ],
+    "id": 8
+  },
+  {
+    "seller_id": 2,
+    "category_id": 1,
+    "title": "Stardew Valley",
+    "description": "Цифровой товар. Код выдаётся сразу после оплаты.",
+    "price": 390.0,
+    "status": "active",
+    "reject_reason": "",
+    "keys": [
+      {
+        "value": "DEMO-16B1B5B3",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-EED87F64",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-ECD473B5",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-F39A8CC2",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-1158819E",
+        "is_sold": false
+      }
+    ],
+    "id": 9
+  },
+  {
+    "seller_id": 2,
+    "category_id": 1,
+    "title": "Hollow Knight",
+    "description": "Цифровой товар. Код выдаётся сразу после оплаты.",
+    "price": 350.0,
+    "status": "active",
+    "reject_reason": "",
+    "keys": [
+      {
+        "value": "DEMO-85E11F77",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-1284789D",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-D5EE90C1",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-482B7EF6",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-F011CBB3",
+        "is_sold": false
+      }
+    ],
+    "id": 10
+  },
+  {
+    "seller_id": 2,
+    "category_id": 1,
+    "title": "Terraria",
+    "description": "Цифровой товар. Код выдаётся сразу после оплаты.",
+    "price": 290.0,
+    "status": "active",
+    "reject_reason": "",
+    "keys": [
+      {
+        "value": "DEMO-0984A3BD",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-B5C24907",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-42E3665D",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-352F1169",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-92AFF90C",
+        "is_sold": false
+      }
+    ],
+    "id": 11
+  },
+  {
+    "seller_id": 2,
+    "category_id": 1,
+    "title": "Sekiro",
+    "description": "Цифровой товар. Код выдаётся сразу после оплаты.",
+    "price": 2390.0,
+    "status": "active",
+    "reject_reason": "",
+    "keys": [
+      {
+        "value": "DEMO-B9684BE0",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-979C1733",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-FE8BCD1E",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-EB40DEA4",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-BA1681E4",
+        "is_sold": false
+      }
+    ],
+    "id": 12
+  },
+  {
+    "seller_id": 2,
+    "category_id": 2,
+    "title": "Spotify Premium, 1 месяц",
+    "description": "Цифровой товар. Код выдаётся сразу после оплаты.",
+    "price": 299.0,
+    "status": "active",
+    "reject_reason": "",
+    "keys": [
+      {
+        "value": "DEMO-F79A1AC9",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-12A79498",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-5E14728E",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-65970449",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-4B261E30",
+        "is_sold": false
+      }
+    ],
+    "id": 13
+  },
+  {
+    "seller_id": 2,
+    "category_id": 2,
+    "title": "Discord Nitro, 1 месяц",
+    "description": "Цифровой товар. Код выдаётся сразу после оплаты.",
+    "price": 649.0,
+    "status": "active",
+    "reject_reason": "",
+    "keys": [
+      {
+        "value": "DEMO-0F9DDF7E",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-9FFB3273",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-DA155193",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-D08DE082",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-155B3427",
+        "is_sold": false
+      }
+    ],
+    "id": 14
+  },
+  {
+    "seller_id": 2,
+    "category_id": 2,
+    "title": "YouTube Premium, 1 месяц",
+    "description": "Цифровой товар. Код выдаётся сразу после оплаты.",
+    "price": 349.0,
+    "status": "active",
+    "reject_reason": "",
+    "keys": [
+      {
+        "value": "DEMO-4A9B848B",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-B61D21E1",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-26040243",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-52C7A174",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-0332E54E",
+        "is_sold": false
+      }
+    ],
+    "id": 15
+  },
+  {
+    "seller_id": 2,
+    "category_id": 2,
+    "title": "Telegram Premium, 3 месяца",
+    "description": "Цифровой товар. Код выдаётся сразу после оплаты.",
+    "price": 990.0,
+    "status": "active",
+    "reject_reason": "",
+    "keys": [
+      {
+        "value": "DEMO-E6FE4997",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-3B066898",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-1D7E8E1B",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-56C28687",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-7BFDE358",
+        "is_sold": false
+      }
+    ],
+    "id": 16
+  },
+  {
+    "seller_id": 2,
+    "category_id": 2,
+    "title": "Netflix, 1 месяц",
+    "description": "Цифровой товар. Код выдаётся сразу после оплаты.",
+    "price": 899.0,
+    "status": "active",
+    "reject_reason": "",
+    "keys": [
+      {
+        "value": "DEMO-F43BE281",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-DFFAB1BD",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-B369CFAA",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-37163DF3",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-A2AA0237",
+        "is_sold": false
+      }
+    ],
+    "id": 17
+  },
+  {
+    "seller_id": 2,
+    "category_id": 2,
+    "title": "Xbox Game Pass Ultimate",
+    "description": "Цифровой товар. Код выдаётся сразу после оплаты.",
+    "price": 1290.0,
+    "status": "active",
+    "reject_reason": "",
+    "keys": [
+      {
+        "value": "DEMO-26FC4833",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-71B202D9",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-F2BCF12F",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-3F107F89",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-2963D465",
+        "is_sold": false
+      }
+    ],
+    "id": 18
+  },
+  {
+    "seller_id": 2,
+    "category_id": 2,
+    "title": "PS Plus, 1 месяц",
+    "description": "Цифровой товар. Код выдаётся сразу после оплаты.",
+    "price": 850.0,
+    "status": "active",
+    "reject_reason": "",
+    "keys": [
+      {
+        "value": "DEMO-0F688AD8",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-3919706F",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-37139BD0",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-C794955C",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-52E89B73",
+        "is_sold": false
+      }
+    ],
+    "id": 19
+  },
+  {
+    "seller_id": 2,
+    "category_id": 3,
+    "title": "ChatGPT Plus, 1 месяц",
+    "description": "Цифровой товар. Код выдаётся сразу после оплаты.",
+    "price": 2290.0,
+    "status": "active",
+    "reject_reason": "",
+    "keys": [
+      {
+        "value": "DEMO-C317129B",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-1D52602B",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-0310BF97",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-20A825F9",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-6AC91D88",
+        "is_sold": false
+      }
+    ],
+    "id": 20
+  },
+  {
+    "seller_id": 2,
+    "category_id": 3,
+    "title": "Claude Pro, 1 месяц",
+    "description": "Цифровой товар. Код выдаётся сразу после оплаты.",
+    "price": 2290.0,
+    "status": "active",
+    "reject_reason": "",
+    "keys": [
+      {
+        "value": "DEMO-007140D7",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-9E59F52E",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-24DD37C9",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-E4FA8BC8",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-039C400A",
+        "is_sold": false
+      }
+    ],
+    "id": 21
+  },
+  {
+    "seller_id": 2,
+    "category_id": 3,
+    "title": "Midjourney Basic, 1 месяц",
+    "description": "Цифровой товар. Код выдаётся сразу после оплаты.",
+    "price": 1190.0,
+    "status": "active",
+    "reject_reason": "",
+    "keys": [
+      {
+        "value": "DEMO-0AA34400",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-7D7374B5",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-B4EDA6FF",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-AAB52017",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-078499CC",
+        "is_sold": false
+      }
+    ],
+    "id": 22
+  },
+  {
+    "seller_id": 2,
+    "category_id": 3,
+    "title": "Gemini Advanced, 1 месяц",
+    "description": "Цифровой товар. Код выдаётся сразу после оплаты.",
+    "price": 1990.0,
+    "status": "active",
+    "reject_reason": "",
+    "keys": [
+      {
+        "value": "DEMO-D70C053E",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-7B44CA4F",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-AA96C340",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-189755AC",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-5B65E2A2",
+        "is_sold": false
+      }
+    ],
+    "id": 23
+  },
+  {
+    "seller_id": 2,
+    "category_id": 3,
+    "title": "Perplexity Pro, 1 месяц",
+    "description": "Цифровой товар. Код выдаётся сразу после оплаты.",
+    "price": 1590.0,
+    "status": "active",
+    "reject_reason": "",
+    "keys": [
+      {
+        "value": "DEMO-9DDBE170",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-2F146417",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-7D16C0EF",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-974FA0DA",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-8EB47E39",
+        "is_sold": false
+      }
+    ],
+    "id": 24
+  },
+  {
+    "seller_id": 2,
+    "category_id": 4,
+    "title": "Steam, карта 1000 ₽",
+    "description": "Цифровой товар. Код выдаётся сразу после оплаты.",
+    "price": 1090.0,
+    "status": "active",
+    "reject_reason": "",
+    "keys": [
+      {
+        "value": "DEMO-39F957C9",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-D6ED3693",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-91B757F5",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-23A5C85B",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-3AFA6251",
+        "is_sold": false
+      }
+    ],
+    "id": 25
+  },
+  {
+    "seller_id": 2,
+    "category_id": 4,
+    "title": "Roblox, 800 Robux",
+    "description": "Цифровой товар. Код выдаётся сразу после оплаты.",
+    "price": 990.0,
+    "status": "active",
+    "reject_reason": "",
+    "keys": [
+      {
+        "value": "DEMO-C317CC84",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-065AD353",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-3E4C8DCB",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-DDE2A373",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-8E1B0BAA",
+        "is_sold": false
+      }
+    ],
+    "id": 26
+  },
+  {
+    "seller_id": 2,
+    "category_id": 4,
+    "title": "Fortnite, 1000 V-Bucks",
+    "description": "Цифровой товар. Код выдаётся сразу после оплаты.",
+    "price": 890.0,
+    "status": "active",
+    "reject_reason": "",
+    "keys": [
+      {
+        "value": "DEMO-F2C70A57",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-A335674D",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-57F50A88",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-684ABBF2",
+        "is_sold": false
+      },
+      {
+        "value": "DEMO-612F064D",
+        "is_sold": false
+      }
+    ],
+    "id": 27
+  }
+]

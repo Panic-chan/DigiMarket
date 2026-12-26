@@ -1,0 +1,32 @@
+[
+  {
+    "login": "admin",
+    "salt": "c8a67b943d48b4068207d7e1070cdb1c",
+    "password_hash": "d8d2974a7868315e1bd8beeff724e67907f9ffda171c6e30c473cb00bd00fa7a",
+    "role": "admin",
+    "balance": 0.0,
+    "rating": 0.0,
+    "is_blocked": false,
+    "id": 1
+  },
+  {
+    "login": "seller",
+    "salt": "11819b17615ab2eee3f03b5e4c9b6057",
+    "password_hash": "a801d40635a3bf8fdcc75911eeec19f77a5439984b31c0e14295e95ff3f2fd4f",
+    "role": "seller",
+    "balance": 0.0,
+    "rating": 0.0,
+    "is_blocked": false,
+    "id": 2
+  },
+  {
+    "login": "buyer",
+    "salt": "415afaaa3839524e8a03f671f460718b",
+    "password_hash": "10872815806a2e5b5a5ed54ec5907f3c96199ca48a845964c7b6d98f35dad0a3",
+    "role": "buyer",
+    "balance": 0.0,
+    "rating": 0.0,
+    "is_blocked": false,
+    "id": 3
+  }
+]

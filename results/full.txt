@@ -1,0 +1,195 @@
+python test_io.py
+01 JSON: полное совпадение
+02 Повреждённый JSON отклонён
+03 Повторный импорт categories без изменений
+04 Повторный импорт products без изменений
+05 Добавление категории
+06 Переименование по id
+07 Новый товар на модерации
+08 Обновление цены с сохранением ключей
+09 Повтор id отклонён
+10 Ошибка второй записи без изменения базы
+11 Строгий отказ и два исправления
+12 Заказы доступны только для экспорта в CSV
+13 TXT без возврата в сумме продаж
+14 Комплект из пяти файлов
+python test_validator.py
+M1 'Игра' 'ПК' 490 принято
+M2 'Игра' 'ПК' 490,50 принято
+M3 ' ' 'ПК' 1 отклонено
+M4 'Игра' '' 1 отклонено
+M5 'Игра' 'ПК' 0 отклонено
+M6 'Игра' 'ПК' -1 отклонено
+M7 'Игра' 'ПК' nan отклонено
+M8 'Игра' 'ПК' 1.999 отклонено
+A1 {} принято
+A2 {'id': '0'} отклонено
+A3 {'seller_id': '3'} отклонено
+A4 {'category_id': '999'} отклонено
+A5 {'price': '4,5'} отклонено
+A6 {'title': ' Игра'} отклонено
+A7 {'description': ''} отклонено
+A8 {'id': '1.5'} отклонено
+F1 title '  Pixel   Garden ' → Pixel Garden
+F2 price '490,50' → 490.5
+F3 description ' ПК ' → ПК
+F4 category_id ' 1 ' → 1
+F5 title '   ' → отклонено
+F6 price '-4' → отклонено
+F7 price '1,2,3' → отклонено
+F8 seller_id '999' → отклонено
+J1 Корректная копия принята
+J2 Ошибка JSON: Неверный источник или версия
+J3 Ошибка JSON: orders: нужен список
+J4 Ошибка JSON: products: нужен список
+J5 Ошибка JSON: Нет активного администратора
+J6 Ошибка JSON: Ошибка связей товара
+J7 Ошибка JSON: Есть проданный ключ без заказа
+J8 Ошибка JSON: Ошибка покупателя или выданного ключа
+python check_gui.py
+OK Регистрация и повтор логина
+OK Неверный пароль
+OK Нулевая цена
+OK Создание товара и загрузка трёх ключей
+OK Одобрение товара
+OK Запрет самоблокировки
+OK Запрет удаления занятой категории
+OK Ошибочный адрес
+OK Отмена оплаты
+OK Покупка и выдача первого ключа
+OK Пересчёт рейтинга
+OK Открытие спора по второму заказу
+OK Ответ продавца
+OK Возврат без начисления продавцу
+OK Обратный диапазон дат
+OK Две строки CSV и четыре файла в ZIP
+OK Просроченный спор, начисление 490 ₽ и повторная загрузка
+OK Выгрузка пяти файлов
+OK Отказ без частичной записи
+OK Отмена предварительного просмотра
+OK Запись после исправления
+OK Восстановление JSON и две страховочные копии
+python -m unittest discover -s tests -v
+test_ascending_active (test_catalog.Catalog.test_ascending_active) ... ok
+test_case (test_catalog.Catalog.test_case) ... ok
+test_category (test_catalog.Catalog.test_category) ... ok
+test_descending (test_catalog.Catalog.test_descending) ... ok
+test_duplicate_in_file (test_catalog.Catalog.test_duplicate_in_file) ... ok
+test_duplicate_sold (test_catalog.Catalog.test_duplicate_sold) ... ok
+test_empty (test_catalog.Catalog.test_empty) ... ok
+test_new_stock (test_catalog.Catalog.test_new_stock) ... ok
+test_already_open (test_dispute.Dispute.test_already_open) ... ok
+test_at_deadline (test_dispute.Dispute.test_at_deadline) ... ok
+test_frozen (test_dispute.Dispute.test_frozen) ... ok
+test_late (test_dispute.Dispute.test_late) ... ok
+test_no_reason (test_dispute.Dispute.test_no_reason) ... ok
+test_refund (test_dispute.Dispute.test_refund) ... ok
+test_reject (test_dispute.Dispute.test_reject) ... ok
+test_repeat_decision (test_dispute.Dispute.test_repeat_decision) ... ok
+test_category (test_files.Csv.test_category) ... ok
+test_duplicate (test_files.Csv.test_duplicate) ... ok
+test_empty (test_files.Csv.test_empty) ... ok
+test_fix (test_files.Csv.test_fix) ... ok
+test_header (test_files.Csv.test_header) ... ok
+test_merge (test_files.Csv.test_merge) ... ok
+test_new (test_files.Csv.test_new) ... ok
+test_no_codes (test_files.Csv.test_no_codes) ... ok
+test_no_partial (test_files.Csv.test_no_partial) ... ok
+test_orders (test_files.Csv.test_orders) ... ok
+test_owner (test_files.Csv.test_owner) ... ok
+test_reimport (test_files.Csv.test_reimport) ... ok
+test_rename (test_files.Csv.test_rename) ... ok
+test_same_name (test_files.Csv.test_same_name) ... ok
+test_broken (test_files.Json.test_broken) ... ok
+test_data_key (test_files.Json.test_data_key) ... ok
+test_invalid_export (test_files.Json.test_invalid_export) ... ok
+test_roundtrip (test_files.Json.test_roundtrip) ... ok
+test_source (test_files.Json.test_source) ... ok
+test_timestamp (test_files.Json.test_timestamp) ... ok
+test_unicode (test_files.Json.test_unicode) ... ok
+test_version (test_files.Json.test_version) ... ok
+test_complete_set (test_files.Reports.test_complete_set) ... ok
+test_empty (test_files.Reports.test_empty) ... ok
+test_no_keys (test_files.Reports.test_no_keys) ... ok
+test_pending (test_files.Reports.test_pending) ... ok
+test_revenue (test_files.Reports.test_revenue) ... ok
+test_stock (test_files.Reports.test_stock) ... ok
+test_approve (test_manager.Manager.test_approve) ... ok
+test_blank (test_manager.Manager.test_blank) ... ok
+test_block (test_manager.Manager.test_block) ... ok
+test_conflict (test_manager.Manager.test_conflict) ... ok
+test_duplicate (test_manager.Manager.test_duplicate) ... ok
+test_find (test_manager.Manager.test_find) ... ok
+test_first_id (test_manager.Manager.test_first_id) ... ok
+test_gap (test_manager.Manager.test_gap) ... ok
+test_no_reason (test_manager.Manager.test_no_reason) ... ok
+test_reject (test_manager.Manager.test_reject) ... ok
+test_rename (test_manager.Manager.test_rename) ... ok
+test_self (test_manager.Manager.test_self) ... ok
+test_trim (test_manager.Manager.test_trim) ... ok
+test_unknown (test_manager.Manager.test_unknown) ... ok
+test_unused (test_manager.Manager.test_unused) ... ok
+test_used (test_manager.Manager.test_used) ... ok
+test_exactly_72_hours (test_purchase.Purchase.test_exactly_72_hours) ... ok
+test_first_key (test_purchase.Purchase.test_first_key) ... ok
+test_ids (test_purchase.Purchase.test_ids) ... ok
+test_no_double_payment (test_purchase.Purchase.test_no_double_payment) ... ok
+test_no_stock (test_purchase.Purchase.test_no_stock) ... ok
+test_one_second_later (test_purchase.Purchase.test_one_second_later) ... ok
+test_price_snapshot (test_purchase.Purchase.test_price_snapshot) ... ok
+test_second_key (test_purchase.Purchase.test_second_key) ... ok
+test_average (test_seller.Seller.test_average) ... ok
+test_bad_grade (test_seller.Seller.test_bad_grade) ... ok
+test_comma (test_seller.Seller.test_comma) ... ok
+test_full_withdrawal (test_seller.Seller.test_full_withdrawal) ... ok
+test_negative (test_seller.Seller.test_negative) ... ok
+test_no_disputed_review (test_seller.Seller.test_no_disputed_review) ... ok
+test_overdraft (test_seller.Seller.test_overdraft) ... ok
+test_repeat_review (test_seller.Seller.test_repeat_review) ... ok
+test_zero_grade (test_seller.Seller.test_zero_grade) ... ok
+test_checked (test_validation.Manual.test_checked) ... ok
+test_comma (test_validation.Manual.test_comma) ... ok
+test_empty (test_validation.Manual.test_empty) ... ok
+test_errors (test_validation.Manual.test_errors) ... ok
+test_integer (test_validation.Manual.test_integer) ... ok
+test_letters (test_validation.Manual.test_letters) ... ok
+test_long (test_validation.Manual.test_long) ... ok
+test_maximum (test_validation.Manual.test_maximum) ... ok
+test_minimum (test_validation.Manual.test_minimum) ... ok
+test_nan (test_validation.Manual.test_nan) ... ok
+test_negative (test_validation.Manual.test_negative) ... ok
+test_precision (test_validation.Manual.test_precision) ... ok
+test_trim (test_validation.Manual.test_trim) ... ok
+test_zero (test_validation.Manual.test_zero) ... ok
+test_bad_fix (test_validation.Rows.test_bad_fix) ... ok
+test_blank (test_validation.Rows.test_blank) ... ok
+test_buyer (test_validation.Rows.test_buyer) ... ok
+test_comma (test_validation.Rows.test_comma) ... ok
+test_fix_category_id (test_validation.Rows.test_fix_category_id) ... ok
+test_fix_description (test_validation.Rows.test_fix_description) ... ok
+test_fix_price (test_validation.Rows.test_fix_price) ... ok
+test_fix_title (test_validation.Rows.test_fix_title) ... ok
+test_fraction (test_validation.Rows.test_fraction) ... ok
+test_missing (test_validation.Rows.test_missing) ... ok
+test_null (test_validation.Rows.test_null) ... ok
+test_spaces (test_validation.Rows.test_spaces) ... ok
+test_valid (test_validation.Rows.test_valid) ... ok
+test_zero (test_validation.Rows.test_zero) ... ok
+test_admin (test_validation.Structure.test_admin) ... ok
+test_category (test_validation.Structure.test_category) ... ok
+test_date (test_validation.Structure.test_date) ... ok
+test_duplicate (test_validation.Structure.test_duplicate) ... ok
+test_key (test_validation.Structure.test_key) ... ok
+test_missing (test_validation.Structure.test_missing) ... ok
+test_role (test_validation.Structure.test_role) ... ok
+test_sold (test_validation.Structure.test_sold) ... ok
+test_source (test_validation.Structure.test_source) ... ok
+test_type (test_validation.Structure.test_type) ... ok
+test_valid (test_validation.Structure.test_valid) ... ok
+test_version (test_validation.Structure.test_version) ... ok
+
+----------------------------------------------------------------------
+Ran 117 tests in 0.011s
+
+OK
+Все выбранные группы прошли проверку.
